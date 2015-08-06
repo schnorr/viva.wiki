@@ -10,6 +10,8 @@ Licence 3](http://www.gnu.org/licenses/gpl.html).
 
 ### Documentation
 
+For [[viva]] and [[vv_treemap]], you can get some documentation on the man pages.
+
 * [[viva]] (Interactive Graph Visualization)
 * [[vv_treemap]] (Squarified Treemap Visualization)
 * [Paje File Format](http://paje.sourceforge.net/download/publication/lang-paje.pdf) (Complete description of the Paje file format)
