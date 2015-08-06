@@ -36,21 +36,23 @@ We recommend an out-of-source compilation:
 When you configure Viva, you may want to specify an installation
 directory for all the Viva's binaries. You do that using cmake, like
 this (supposing you are inside the build directory within Viva's
-cloned repository and you want to install everything in /tmp/Viva/):
+cloned repository and you want to install everything in /tmp/viva/):
 
-     cmake -DCMAKE_INSTALL_PREFIX=/tmp/Viva/ .. ;
+     cmake -DCMAKE_INSTALL_PREFIX=/tmp/viva/ .. ;
      make ;
      make install
 
-The contents of /tmp/Viva/ when Viva is configured with this command are:
+The contents of /tmp/viva/ when Viva is configured with this command are:
 
-    $ find /tmp/Viva/
-    /tmp/Viva/
-    /tmp/Viva/bin
-    /tmp/Viva/bin/viva
-    /tmp/Viva/bin/vv_treemap
-    /tmp/Viva/lib
-    /tmp/Viva/lib/libvivautils.so
+    $ find /tmp/viva/
+    /tmp/viva/
+    /tmp/viva/man
+    /tmp/viva/man/man1
+    /tmp/viva/man/man1/vv_treemap.1
+    /tmp/viva/man/man1/viva.1
+    /tmp/viva/bin
+    /tmp/viva/bin/vv_treemap
+    /tmp/viva/bin/viva
 
 Note the presence of **[[viva]]** and **[[vv_treemap]]** binaries that
 were installed. Now that you have installed viva tools, you might want
