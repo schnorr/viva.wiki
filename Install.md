@@ -57,4 +57,4 @@ The contents of /tmp/viva/ when Viva is configured with this command are:
 Note the presence of **[[viva]]** and **[[vv_treemap]]** binaries that
 were installed. Now that you have installed viva tools, you might want
 to check the [[viva]] or the [[vv_treemap]] documentation to learn how
-to use them.
+to use them. You can also check the man pages for each of these tools.
